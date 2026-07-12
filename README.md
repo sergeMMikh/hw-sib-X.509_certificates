@@ -263,3 +263,17 @@ hosts настроен
 ![hosts](image-9.png)
 
 </details>
+
+## Результат
+
+1. Ссылки на файлы:
+
+* [client.pfx](certificates/client.pfx)
+* [ca.crt](certificates/ca.crt)
+* [server.crt](certificates/server.crt)
+* Пароль: `Passwd_1234567890`
+
+2. Скришот страницы свойст сертификата
+
+![sertificate](image-10.png)
+

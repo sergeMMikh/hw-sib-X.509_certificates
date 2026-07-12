@@ -101,31 +101,31 @@ openssl pkcs12 -export -out client.pfx -inkey client.key -in client.crt -certfil
 
 1. Сначала создайте приватный ключ для Certificate Authority
 
-![alt text](image-1.png)
+![alt text](pic/hw/image-1.png)
 
 2. Создайте CA certificate.
 
-![alt text](image.png)
+![alt text](pic/hw/image.png)
 
 3. Создайте ключ для сервера и запрос на сертификат для использования HTTPS.
 
-![alt text](image-2.png)
+![alt text](pic/hw/image-2.png)
 
 4. Подпишите запрос и выдайте сертификат серверу.
 
-![alt text](image-3.png)
+![alt text](pic/hw/image-3.png)
 
 5. Создайте ключ и запрос на подпись сертификата для каждого клиента.
 
-![alt text](image-4.png)
+![alt text](pic/hw/image-4.png)
 
 6. Подпишите запрос и выдайте сертификат клиенту на 1 день.
 
-![alt text](image-5.png)
+![alt text](pic/hw/image-5.png)
 
 7. Экспортируйте сертификат в формат PFX для установки в браузер.
 
-![alt text](image-6.png)
+![alt text](pic/hw/image-6.png)
 
 </details>
 
@@ -201,9 +201,9 @@ http {
 <details>
 <summary>Выполнение</summary>
 
-![nginx](image-7.png)
+![nginx](pic/hw/image-7.png)
 
-![sertificates](image-8.png)
+![sertificates](pic/hw/image-8.png)
 
 
 </details>
@@ -260,7 +260,13 @@ http {
 
 hosts настроен
 
-![hosts](image-9.png)
+После настройки получаем защтщённое соединение
+
+![HTTPS-однако](pic/hw/image-11.png)
+
+После удаления сертификата- всё грустно.
+
+![hosts](pic/hw/image-9.png)
 
 </details>
 
@@ -273,7 +279,7 @@ hosts настроен
 * [server.crt](certificates/server.crt)
 * Пароль: `Passwd_1234567890`
 
-2. Скришот страницы свойст сертификата
+2. Скришот  информации о сертификате
 
-![sertificate](image-10.png)
+![sertificate is valid](pic/hw/image-12.png)
 
